@@ -15,8 +15,8 @@
   ],
   "credit": "NASA Black Marble VJ146A2 (NOAA-20 VIIRS), NASA LAADS DAAC.",
   "disclosure": "Median of 5×5 pixels around each city. Cloudy nights are flagged, not filled: clouds, not blackouts.",
-  "source_time_utc": "2026-11-17T00:00:00Z",
-  "generated_utc": "2026-11-26T10:57:53Z",
+  "source_time_utc": "2026-11-18T00:00:00Z",
+  "generated_utc": "2026-11-29T10:26:23Z",
   "short_name": "VJ146A2",
   "variable": "DNB_BRDF-Corrected_NTL",
   "units": "nW·cm⁻²·sr⁻¹",
@@ -68,7 +68,8 @@
         "2026-11-14",
         "2026-11-15",
         "2026-11-16",
-        "2026-11-17"
+        "2026-11-17",
+        "2026-11-18"
       ],
       "radiance": [
         26.79,
@@ -110,6 +111,7 @@
         33.66,
         32.83,
         18.72,
+        null,
         null,
         null
       ],
@@ -154,6 +156,7 @@
         1.0,
         1.0,
         0.0,
+        0.0,
         0.0
       ],
       "cloud_masked": [
@@ -196,6 +199,7 @@
         false,
         false,
         false,
+        true,
         true,
         true
       ]
@@ -245,7 +249,8 @@
         "2026-11-14",
         "2026-11-15",
         "2026-11-16",
-        "2026-11-17"
+        "2026-11-17",
+        "2026-11-18"
       ],
       "radiance": [
         16.93,
@@ -288,7 +293,8 @@
         27.63,
         22.23,
         29.7,
-        22.67
+        22.67,
+        null
       ],
       "valid_share": [
         1.0,
@@ -331,7 +337,8 @@
         1.0,
         1.0,
         1.0,
-        0.76
+        0.76,
+        0.0
       ],
       "cloud_masked": [
         false,
@@ -374,7 +381,8 @@
         false,
         false,
         false,
-        false
+        false,
+        true
       ]
     },
     "Khulna": {
@@ -422,7 +430,8 @@
         "2026-11-14",
         "2026-11-15",
         "2026-11-16",
-        "2026-11-17"
+        "2026-11-17",
+        "2026-11-18"
       ],
       "radiance": [
         9.83,
@@ -464,6 +473,7 @@
         11.98,
         15.67,
         9.11,
+        null,
         null,
         null
       ],
@@ -508,6 +518,7 @@
         1.0,
         1.0,
         0.0,
+        0.0,
         0.0
       ],
       "cloud_masked": [
@@ -550,6 +561,7 @@
         false,
         false,
         false,
+        true,
         true,
         true
       ]

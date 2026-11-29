@@ -36,7 +36,7 @@
   "credit": "Visualization: NASA's Scientific Visualization Studio (SVS 5176) for the NASA Earth Information Center. Data: MUR SST (NASA/JPL PO.DAAC). Check: NOAA Coral Reef Watch.",
   "disclosure": "Anomaly = difference from MUR's own climatology. NOAA Coral Reef Watch uses a different baseline, so an offset is expected.",
   "source_time_utc": "2026-11-17T00:00:00Z",
-  "generated_utc": "2026-11-26T10:56:55Z",
+  "generated_utc": "2026-11-29T10:25:48Z",
   "svs_id": 5176,
   "svs_page": "https://svs.gsfc.nasa.gov/5176/",
   "frame_time_utc": "2026-11-17T00:00:00Z",
@@ -96,13 +96,13 @@
     "test": "C5176",
     "status": "WARN",
     "against": "noaacrwsstanomalyDaily",
-    "against_time": "2026-11-24T12:00:00Z",
+    "against_time": "2026-11-27T12:00:00Z",
     "n_points": 1500,
-    "n_abs_ge_0_5": 1068,
-    "sign_agreement": 0.9119850187265918,
-    "spearman": 0.743598042407409,
-    "median_offset_C": -0.16205461638491503,
-    "median_abs_offset_C": 0.49659947984395325,
+    "n_abs_ge_0_5": 1079,
+    "sign_agreement": 0.8989805375347544,
+    "spearman": 0.7088962600037768,
+    "median_offset_C": -0.1642002600780236,
+    "median_abs_offset_C": 0.512022106631989,
     "ticks_found": 9
   }
 }
