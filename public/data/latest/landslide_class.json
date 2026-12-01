@@ -15,11 +15,11 @@
   ],
   "credit": "Visualization: NASA's Scientific Visualization Studio (SVS 5584) for the NASA Earth Information Center. Data: NASA LHASA.",
   "disclosure": "A model nowcast of landslide exposure, decoded from the picture's legend classes.",
-  "source_time_utc": "2026-11-12T05:00:56Z",
-  "generated_utc": "2026-11-30T11:37:59Z",
+  "source_time_utc": "2026-12-01T05:00:46Z",
+  "generated_utc": "2026-12-01T19:19:47Z",
   "svs_id": 5584,
   "svs_page": "https://svs.gsfc.nasa.gov/5584/",
-  "frame_time_utc": "2026-11-12T05:00:56Z",
+  "frame_time_utc": "2026-12-01T05:00:46Z",
   "frame_time_source": "HTTP Last-Modified of landslides_daily.png",
   "source_file": "landslides_daily.png",
   "projection_of_source": "Robinson",
@@ -78,15 +78,15 @@
     "aggregation": "highest class within 3×3 source pixels, nearest to each cell centre (Robinson → equirectangular)"
   },
   "cells_per_class": [
-    522698,
-    950,
-    285,
-    230,
-    125
+    523340,
+    458,
+    243,
+    190,
+    57
   ],
   "verified": {
     "test": "C5584",
-    "status": "WARN",
-    "age_days": 18.28
+    "status": "PASS",
+    "age_days": 0.6
   }
 }

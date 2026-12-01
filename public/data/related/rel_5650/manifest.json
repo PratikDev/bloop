@@ -11,9 +11,9 @@
  "description": "Plate Carree projection of the most current global precipitation data from IMERG with burned in time stamps. || annotated_flat.jpg (2048x1024) [1.0 MB] || annotated_flat (2048x1024) [900 Item(s)] || annotated_flat_2048x1024.mp4 (2048x1024) [131.4 MB] || ",
  "release_date": "2026-06-05T00:00:00-04:00",
  "period": {
-  "start": "2026-11-11T12:00:00Z",
-  "end": "2026-11-30T05:30:00Z",
-  "label": "11 Nov 2026 – 30 Nov 2026"
+  "start": "2026-11-12T20:00:00Z",
+  "end": "2026-12-01T13:30:00Z",
+  "label": "12 Nov 2026 – 1 Dec 2026"
  },
  "badge": "observation",
  "credits_by_role": {
@@ -67,7 +67,7 @@
   "pass_at": 0.9,
   "shifts_deg": [],
   "iou": {
-   "land": 0.35308659884792765
+   "land": 0.3501231215102905
   },
   "pass": false,
   "best_is_assumed": false
@@ -207,7 +207,7 @@
  ],
  "decode": {
   "mode": "exact",
-  "decoded_share": 0.05183688271604938
+  "decoded_share": 0.05198631687242799
  },
  "layers": [
   {
@@ -215,7 +215,7 @@
    "unit": "relative (0–1)",
    "encoding": "linear",
    "scale": 0.0002538071065989848,
-   "offset": 0.04501859471201897,
+   "offset": 0.04825352504849434,
    "nodata": 65535,
    "below": 65534,
    "grid": {
@@ -232,30 +232,30 @@
     "byte_order": "little"
    },
    "times": [
-    "2026-11-11T12:00:00Z",
-    "2026-11-20T21:00:00Z",
-    "2026-11-30T05:30:00Z"
+    "2026-11-12T20:00:00Z",
+    "2026-11-22T05:00:00Z",
+    "2026-12-01T13:30:00Z"
    ],
    "chunks": [
     {
      "file": "value_000.u16.gz",
      "t0": 0,
      "t1": 3,
-     "bytes": 19016
+     "bytes": 18977
     }
    ],
    "quantisation_step": 0.0002538071065989848,
-   "coverage": 0.03720164609053498,
+   "coverage": 0.03713477366255144,
    "value_range": [
-    0.04501859471201897,
-    0.8795928955078125
+    0.04825352504849434,
+    0.823715090751648
    ],
    "label": "Near Real-Time Global Precipitation from the Global Precipitation Measurement Constellation (relative)",
    "aggregation": "mean of decoded pixels per cell",
    "time_labels": [
-    "11 Nov 2026",
-    "20 Nov 2026",
-    "30 Nov 2026"
+    "12 Nov 2026",
+    "22 Nov 2026",
+    "01 Dec 2026"
    ],
    "display": {
     "colours": [
@@ -330,7 +330,7 @@
    },
    "status": "relative",
    "status_check": "a_auto_source",
-   "statement": "relative: ρ 0.86 vs IMERG precipitation rate (GIBS)"
+   "statement": "relative: ρ 0.87 vs IMERG precipitation rate (GIBS)"
   }
  ],
  "voices": {
@@ -343,8 +343,8 @@
    "view": "global",
    "map": "value",
    "start": {
-    "lat": -1.5,
-    "lon": -2.5
+    "lat": 2.5,
+    "lon": 4.5
    },
    "steps_per_second": 1,
    "channels": [
@@ -372,28 +372,28 @@
    "frames": 3
   },
   "tried": [],
-  "bytes": 30785,
+  "bytes": 30746,
   "budget": 25000000
  },
  "onboarding": {
   "timings_s": {
-   "api": 1.4,
-   "twins": 14.1,
+   "api": 2.6,
+   "twins": 18.1,
    "asset choice": 0.0,
-   "frames": 1.0,
+   "frames": 1.3,
    "frame times": 0.1,
-   "georef": 1.6,
-   "colorbar": 1.5,
-   "inversion": 1.1,
-   "validation": 11.5
+   "georef": 2.2,
+   "colorbar": 1.7,
+   "inversion": 4.0,
+   "validation": 13.2
   },
   "status": "relative"
  },
  "asset_checksums": {
   "file": "checksums.tsv.gz",
   "rows": 7,
-  "sha256_of_list": "0879acf2d67bab78e7c493842d320775e9ede2e35f66737ea600377065b8f1a9"
+  "sha256_of_list": "5b169dbc606378e191d8150b9bc0ad5816e6f23c75c261183dcfd114c1fbc3cc"
  },
- "code_commit": "b039159c1c545d2ef4bda18b17362607598f3d18-dirty",
- "generated_utc": "2026-11-30T11:39:01Z"
+ "code_commit": "03df1aa31842a473371af5619cfa97e33ddf7413-dirty",
+ "generated_utc": "2026-12-01T19:21:48Z"
 }

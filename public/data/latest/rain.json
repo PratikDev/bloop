@@ -2,9 +2,9 @@
   "product": "rain",
   "svs_id": 4285,
   "svs_page": "https://svs.gsfc.nasa.gov/4285/",
-  "frame_time_utc": "2026-11-30T06:30:00Z",
+  "frame_time_utc": "2026-12-01T13:30:00Z",
   "frame_time_meaning": "start of the 30-minute period",
-  "source_file": "rain_imergert_alpha.2026-11-30T06_30_00Z.png",
+  "source_file": "rain_imergert_alpha.2026-12-01T13_30_00Z.png",
   "source_dataset": "GPM IMERG half-hourly V07 (NASA/JAXA, GES DISC): newest frames match the Early run; older frames matched the Late run",
   "units": "mm/h",
   "value_range": [
@@ -25,7 +25,7 @@
     "test": "D2"
   },
   "credit": "Visualization: NASA's Scientific Visualization Studio (SVS 4285), NASA Earth Information Center. Data: GPM IMERG (NASA/JAXA), GES DISC.",
-  "generated_utc": "2026-11-30T11:34:19Z",
+  "generated_utc": "2026-12-01T19:15:35Z",
   "colorbar_variant": "black",
   "grid": {
     "width": 1800,
@@ -44,15 +44,15 @@
     "aggregation": "max of 2x2 source pixels"
   },
   "latest_check": {
-    "frame": "time-lapse frame imergert_alpha.2026-11-30T01_30_00Z.png",
-    "frame_time_utc": "2026-11-30T00:00:00Z",
+    "frame": "latest frame",
+    "frame_time_utc": "2026-12-01T13:30:00Z",
     "imerg_run": "Early",
-    "file": "3B-HHR-E.MS.MRG.3IMERG.20261130-S000000-E002959.0000.V07C.HDF5",
-    "agreement": 0.7766666666666666,
-    "median_abs_log10": 0.31363287414049623,
-    "median_log10_bias": -0.13269872528613907,
-    "n_both_rain": 84,
-    "pass": false,
-    "checked_utc": "2026-11-30T11:37:11Z"
+    "file": "3B-HHR-E.MS.MRG.3IMERG.20261201-S133000-E135959.0810.V07C.HDF5",
+    "agreement": 1.0,
+    "median_abs_log10": 0.0959598070510634,
+    "median_log10_bias": -0.0959598070510634,
+    "n_both_rain": 150,
+    "pass": true,
+    "checked_utc": "2026-12-01T19:18:39Z"
   }
 }

@@ -15,8 +15,8 @@
   ],
   "credit": "NASA Black Marble VJ146A2 (NOAA-20 VIIRS), NASA LAADS DAAC.",
   "disclosure": "Median of 5×5 pixels around each city. Cloudy nights are flagged, not filled: clouds, not blackouts.",
-  "source_time_utc": "2026-11-18T00:00:00Z",
-  "generated_utc": "2026-11-30T11:38:01Z",
+  "source_time_utc": "2026-11-23T00:00:00Z",
+  "generated_utc": "2026-12-01T19:20:07Z",
   "short_name": "VJ146A2",
   "variable": "DNB_BRDF-Corrected_NTL",
   "units": "nW·cm⁻²·sr⁻¹",
@@ -69,7 +69,11 @@
         "2026-11-15",
         "2026-11-16",
         "2026-11-17",
-        "2026-11-18"
+        "2026-11-18",
+        "2026-11-20",
+        "2026-11-21",
+        "2026-11-22",
+        "2026-11-23"
       ],
       "radiance": [
         26.79,
@@ -113,7 +117,11 @@
         18.72,
         null,
         null,
-        null
+        null,
+        null,
+        null,
+        26.69,
+        36.23
       ],
       "valid_share": [
         1.0,
@@ -157,7 +165,11 @@
         1.0,
         0.0,
         0.0,
-        0.0
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0
       ],
       "cloud_masked": [
         false,
@@ -201,7 +213,11 @@
         false,
         true,
         true,
-        true
+        true,
+        true,
+        true,
+        false,
+        false
       ]
     },
     "Chattogram": {
@@ -250,7 +266,11 @@
         "2026-11-15",
         "2026-11-16",
         "2026-11-17",
-        "2026-11-18"
+        "2026-11-18",
+        "2026-11-20",
+        "2026-11-21",
+        "2026-11-22",
+        "2026-11-23"
       ],
       "radiance": [
         16.93,
@@ -294,7 +314,11 @@
         22.23,
         29.7,
         22.67,
-        null
+        null,
+        null,
+        null,
+        null,
+        17.0
       ],
       "valid_share": [
         1.0,
@@ -338,7 +362,11 @@
         1.0,
         1.0,
         0.76,
-        0.0
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
       ],
       "cloud_masked": [
         false,
@@ -382,7 +410,11 @@
         false,
         false,
         false,
-        true
+        true,
+        true,
+        true,
+        true,
+        false
       ]
     },
     "Khulna": {
@@ -431,7 +463,11 @@
         "2026-11-15",
         "2026-11-16",
         "2026-11-17",
-        "2026-11-18"
+        "2026-11-18",
+        "2026-11-20",
+        "2026-11-21",
+        "2026-11-22",
+        "2026-11-23"
       ],
       "radiance": [
         9.83,
@@ -475,7 +511,11 @@
         9.11,
         null,
         null,
-        null
+        null,
+        null,
+        null,
+        null,
+        10.48
       ],
       "valid_share": [
         1.0,
@@ -519,7 +559,11 @@
         1.0,
         0.0,
         0.0,
-        0.0
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.52
       ],
       "cloud_masked": [
         false,
@@ -563,7 +607,11 @@
         false,
         true,
         true,
-        true
+        true,
+        true,
+        true,
+        true,
+        false
       ]
     }
   }
