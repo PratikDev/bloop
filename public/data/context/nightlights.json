@@ -15,8 +15,8 @@
   ],
   "credit": "NASA Black Marble VJ146A2 (NOAA-20 VIIRS), NASA LAADS DAAC.",
   "disclosure": "Median of 5×5 pixels around each city. Cloudy nights are flagged, not filled: clouds, not blackouts.",
-  "source_time_utc": "2026-11-25T00:00:00Z",
-  "generated_utc": "2026-12-04T03:15:45Z",
+  "source_time_utc": "2026-11-27T00:00:00Z",
+  "generated_utc": "2026-12-05T10:45:26Z",
   "short_name": "VJ146A2",
   "variable": "DNB_BRDF-Corrected_NTL",
   "units": "nW·cm⁻²·sr⁻¹",
@@ -76,7 +76,9 @@
         "2026-11-22",
         "2026-11-23",
         "2026-11-24",
-        "2026-11-25"
+        "2026-11-25",
+        "2026-11-26",
+        "2026-11-27"
       ],
       "radiance": [
         26.79,
@@ -127,7 +129,9 @@
         26.69,
         36.23,
         32.24,
-        39.69
+        39.69,
+        32.73,
+        34.77
       ],
       "valid_share": [
         1.0,
@@ -175,6 +179,8 @@
         0.0,
         0.0,
         0.0,
+        1.0,
+        1.0,
         1.0,
         1.0,
         1.0,
@@ -226,6 +232,8 @@
         true,
         true,
         true,
+        false,
+        false,
         false,
         false,
         false,
@@ -285,7 +293,9 @@
         "2026-11-22",
         "2026-11-23",
         "2026-11-24",
-        "2026-11-25"
+        "2026-11-25",
+        "2026-11-26",
+        "2026-11-27"
       ],
       "radiance": [
         16.93,
@@ -336,7 +346,9 @@
         null,
         17.0,
         23.03,
-        33.91
+        33.91,
+        41.18,
+        30.1
       ],
       "valid_share": [
         1.0,
@@ -385,6 +397,8 @@
         0.0,
         0.0,
         0.0,
+        1.0,
+        1.0,
         1.0,
         1.0,
         1.0
@@ -436,6 +450,8 @@
         true,
         true,
         true,
+        false,
+        false,
         false,
         false,
         false
@@ -494,7 +510,9 @@
         "2026-11-22",
         "2026-11-23",
         "2026-11-24",
-        "2026-11-25"
+        "2026-11-25",
+        "2026-11-26",
+        "2026-11-27"
       ],
       "radiance": [
         9.83,
@@ -545,7 +563,9 @@
         null,
         10.48,
         15.5,
-        19.92
+        19.92,
+        18.0,
+        18.25
       ],
       "valid_share": [
         1.0,
@@ -596,6 +616,8 @@
         0.0,
         0.52,
         1.0,
+        1.0,
+        1.0,
         1.0
       ],
       "cloud_masked": [
@@ -645,6 +667,8 @@
         true,
         true,
         true,
+        false,
+        false,
         false,
         false,
         false

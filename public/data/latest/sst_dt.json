@@ -15,10 +15,10 @@
   ],
   "credit": "Data: MUR SST v4.1, dt_1km_data (NASA/JPL PO.DAAC).",
   "disclosure": "Hours between the analysis and the nearest 1 km infrared measurement. Long gaps (often clouds) mean the value is filled in from other sensors.",
-  "source_time_utc": "2026-12-02T09:00:00Z",
-  "generated_utc": "2026-12-04T03:15:15Z",
-  "mur_date": "2026-12-02",
-  "mur_file": "20261202090000-JPL-L4_GHRSST-SSTfnd-MUR-GLOB-v02.0-fv04.1.nc",
+  "source_time_utc": "2026-12-03T09:00:00Z",
+  "generated_utc": "2026-12-05T10:45:05Z",
+  "mur_date": "2026-12-03",
+  "mur_file": "20261203090000-JPL-L4_GHRSST-SSTfnd-MUR-GLOB-v02.0-fv04.1.nc",
   "units": "hours",
   "variable": "dt_1km_data",
   "variable_comment": "The grid value is hours between the analysis time and the most recent MODIS or VIIRS 1km L2P datum within 0.01 degrees from the grid point.  \"Fill value\" indicates absence of such 1km data at the grid point.",
@@ -34,8 +34,8 @@
     "aggregation": "mean |hours| over pixels with a 1 km datum; 254 when fewer than 50% of the cell's pixels had one; 255 = land (no SST)"
   },
   "summary": {
-    "ocean_cells": 352448,
-    "looked_share": 0.1635,
-    "median_hours": 24.0
+    "ocean_cells": 352463,
+    "looked_share": 0.1326,
+    "median_hours": 22.0
   }
 }
