@@ -15,11 +15,11 @@
   ],
   "credit": "Visualization: NASA's Scientific Visualization Studio (SVS 5315) for the NASA Earth Information Center. Data: NASA GISS GlobalFWI (experimental).",
   "disclosure": "An experimental 1-day forecast (a model), decoded from the picture's six legend classes.",
-  "source_time_utc": "2026-12-10T07:10:34Z",
-  "generated_utc": "2026-12-10T16:58:15Z",
+  "source_time_utc": "2026-12-11T07:17:36Z",
+  "generated_utc": "2026-12-11T18:16:05Z",
   "svs_id": 5315,
   "svs_page": "https://svs.gsfc.nasa.gov/5315/",
-  "frame_time_utc": "2026-12-10T07:10:34Z",
+  "frame_time_utc": "2026-12-11T07:17:36Z",
   "frame_time_source": "HTTP Last-Modified of FWI_forecast_latest.png",
   "forecast": "1-day",
   "source_file": "FWI_forecast_latest.png",
@@ -67,7 +67,7 @@
   "verified": {
     "test": "C5315",
     "status": "PASS",
-    "decoded_share": 0.931304069208587,
+    "decoded_share": 0.931119271914418,
     "swatches": [
       [
         127,
@@ -110,8 +110,8 @@
     },
     "bd_box_counts": {
       "0": 27,
-      "1": 219,
-      "2": 6,
+      "1": 221,
+      "2": 4,
       "3": 0,
       "4": 0,
       "5": 0,

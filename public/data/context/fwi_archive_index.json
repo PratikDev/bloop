@@ -15,8 +15,8 @@
   ],
   "credit": "Visualization: NASA's Scientific Visualization Studio (SVS 5315) for the NASA Earth Information Center.",
   "disclosure": "SVS keeps no archive of this map, so Bloop saves one copy a day.",
-  "source_time_utc": "2026-12-10T07:10:34Z",
-  "generated_utc": "2026-12-10T16:58:15Z",
+  "source_time_utc": "2026-12-11T07:17:36Z",
+  "generated_utc": "2026-12-11T18:16:05Z",
   "keep_days": 60,
   "grid": {
     "width": 1024,
@@ -478,6 +478,26 @@
         "0": 27,
         "1": 219,
         "2": 6,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "file": "archive/fwi/FWI_20261211.u8.gz",
+      "issued_utc": "2026-12-11T07:17:36Z",
+      "places": {
+        "Dhaka": 1,
+        "Chattogram": 1,
+        "Rajshahi": 1,
+        "Sylhet": 1
+      },
+      "bd_box_counts": {
+        "0": 27,
+        "1": 221,
+        "2": 4,
         "3": 0,
         "4": 0,
         "5": 0,
