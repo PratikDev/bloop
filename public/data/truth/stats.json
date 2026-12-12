@@ -4,17 +4,17 @@
   "credit": "Data: MUR SST (NASA/JPL PO.DAAC). Visualization: NASA's Scientific Visualization Studio (SVS 5101) for the NASA Earth Information Center.; Data: GPM IMERG (NASA/JAXA, GES DISC). Visualization: NASA's Scientific Visualization Studio (SVS 4285) for the NASA Earth Information Center.; NASA GLOBE Program (GLOBE Clouds 2025 v3.4, satellite-matched)",
   "sst": {
     "source": "truth/sst_pairs.json",
-    "frame_time_utc": "2026-12-10T00:00:00Z",
-    "spearman_rho": 0.999,
-    "p": 2.5493833631821486e-84,
+    "frame_time_utc": "2026-12-11T00:00:00Z",
+    "spearman_rho": 0.998,
+    "p": 9.772999594205564e-73,
     "n": 60
   },
   "rain": {
     "source": "truth/rain_pairs.json",
-    "frame_time_utc": "2026-12-11T00:00:00Z",
+    "frame_time_utc": "2026-12-12T11:30:00Z",
     "pairs_used": "both rain (kind = rain)",
-    "spearman_rho": 0.127,
-    "p": 0.12121947915851561,
+    "spearman_rho": 0.987,
+    "p": 1.7092414399329134e-120,
     "n": 150
   },
   "globe": {
@@ -23,5 +23,5 @@
     "p": 0.07191928404316646,
     "n": 96
   },
-  "generated_utc": "2026-12-11T18:13:55Z"
+  "generated_utc": "2026-12-12T16:56:21Z"
 }
