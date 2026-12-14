@@ -35,11 +35,11 @@
   ],
   "credit": "Visualization: NASA's Scientific Visualization Studio (SVS 5176) for the NASA Earth Information Center. Data: MUR SST (NASA/JPL PO.DAAC). Check: NOAA Coral Reef Watch.",
   "disclosure": "Anomaly = difference from MUR's own climatology. NOAA Coral Reef Watch uses a different baseline, so an offset is expected.",
-  "source_time_utc": "2026-12-10T00:00:00Z",
-  "generated_utc": "2026-12-13T16:02:08Z",
+  "source_time_utc": "2026-12-11T00:00:00Z",
+  "generated_utc": "2026-12-14T17:27:54Z",
   "svs_id": 5176,
   "svs_page": "https://svs.gsfc.nasa.gov/5176/",
-  "frame_time_utc": "2026-12-10T00:00:00Z",
+  "frame_time_utc": "2026-12-11T00:00:00Z",
   "frame_time_source": "newest dated file in the SVS 5176 frame folders (file name)",
   "source_file": "sst_mur_anomaly_nodates_most_recent.exr",
   "colorbar_file": "sst_mur_anomaly_auto_colorbar_01_print.jpg",
@@ -78,8 +78,8 @@
       952
     ],
     "max_colour_distance": 20,
-    "decoded_pixel_share": 0.5348,
-    "saturated_share": 0.0317
+    "decoded_pixel_share": 0.5349,
+    "saturated_share": 0.0324
   },
   "grid": {
     "width": 1024,
@@ -96,13 +96,13 @@
     "test": "C5176",
     "status": "PASS",
     "against": "noaacrwsstanomalyDaily",
-    "against_time": "2026-12-11T12:00:00Z",
+    "against_time": "2026-12-13T12:00:00Z",
     "n_points": 1500,
-    "n_abs_ge_0_5": 1096,
-    "sign_agreement": 0.916058394160584,
-    "spearman": 0.818682554005028,
-    "median_offset_C": -0.23748374512353732,
-    "median_abs_offset_C": 0.4702145643693104,
+    "n_abs_ge_0_5": 1110,
+    "sign_agreement": 0.9207207207207208,
+    "spearman": 0.8316938944813138,
+    "median_offset_C": -0.22315344603381038,
+    "median_abs_offset_C": 0.4649804941482447,
     "ticks_found": 9
   }
 }
