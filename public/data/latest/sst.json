@@ -2,8 +2,8 @@
   "product": "sst",
   "svs_id": 5101,
   "svs_page": "https://svs.gsfc.nasa.gov/5101/",
-  "frame_time_utc": "2026-12-13T00:00:00Z",
-  "source_file": "sst_sst_mur_20261213_no-dates.exr",
+  "frame_time_utc": "2026-12-14T00:00:00Z",
+  "source_file": "sst_sst_mur_20261214_no-dates.exr",
   "source_dataset": "MUR-JPL-L4-GLOB-v4.1 (NASA/JPL PO.DAAC)",
   "grid": {
     "width": 1024,
@@ -46,14 +46,14 @@
     "note": "Frame colours checked against MUR imply this scale; out-of-sample test = verify_latest.py on a new frame."
   },
   "credit": "Visualization: NASA's Scientific Visualization Studio (SVS 5101), NASA Earth Information Center. Data: MUR SST, NASA/JPL PO.DAAC.",
-  "generated_utc": "2026-12-14T17:24:29Z",
+  "generated_utc": "2026-12-15T21:40:11Z",
   "latest_check": {
-    "date": "2026-12-13",
-    "n": 60,
-    "median_abs": 0.21334214782714866,
-    "p90_abs": 0.6141076141357531,
-    "bias": 0.12191174958348275,
+    "date": "2026-12-14",
+    "n": 58,
+    "median_abs": 0.23655947887900197,
+    "p90_abs": 0.6099609359741124,
+    "bias": 0.09113032089636237,
     "pass": true,
-    "checked_utc": "2026-12-14T17:27:26Z"
+    "checked_utc": "2026-12-15T21:42:54Z"
   }
 }
