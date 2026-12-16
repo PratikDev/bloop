@@ -46,14 +46,14 @@
     "note": "Frame colours checked against MUR imply this scale; out-of-sample test = verify_latest.py on a new frame."
   },
   "credit": "Visualization: NASA's Scientific Visualization Studio (SVS 5101), NASA Earth Information Center. Data: MUR SST, NASA/JPL PO.DAAC.",
-  "generated_utc": "2026-12-15T21:40:11Z",
+  "generated_utc": "2026-12-16T13:28:25Z",
   "latest_check": {
     "date": "2026-12-14",
     "n": 58,
-    "median_abs": 0.23655947887900197,
-    "p90_abs": 0.6099609359741124,
-    "bias": 0.09113032089636237,
+    "median_abs": 0.22220048415658766,
+    "p90_abs": 0.5748708251953194,
+    "bias": 0.08713032089636287,
     "pass": true,
-    "checked_utc": "2026-12-15T21:42:54Z"
+    "checked_utc": "2026-12-16T13:31:33Z"
   }
 }

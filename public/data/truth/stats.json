@@ -6,15 +6,15 @@
     "source": "truth/sst_pairs.json",
     "frame_time_utc": "2026-12-14T00:00:00Z",
     "spearman_rho": 0.999,
-    "p": 1.488723715348804e-76,
+    "p": 1.5354565670501566e-75,
     "n": 58
   },
   "rain": {
     "source": "truth/rain_pairs.json",
-    "frame_time_utc": "2026-12-15T16:30:00Z",
+    "frame_time_utc": "2026-12-16T00:00:00Z",
     "pairs_used": "both rain (kind = rain)",
-    "spearman_rho": 0.984,
-    "p": 4.951066371831809e-112,
+    "spearman_rho": 0.191,
+    "p": 0.01901275099518428,
     "n": 150
   },
   "globe": {
@@ -23,5 +23,5 @@
     "p": 0.07191928404316646,
     "n": 96
   },
-  "generated_utc": "2026-12-15T21:42:55Z"
+  "generated_utc": "2026-12-16T13:31:34Z"
 }

@@ -15,8 +15,8 @@
   ],
   "credit": "NASA Black Marble VJ146A2 (NOAA-20 VIIRS), NASA LAADS DAAC.",
   "disclosure": "Median of 5×5 pixels around each city. Cloudy nights are flagged, not filled: clouds, not blackouts.",
-  "source_time_utc": "2026-12-07T00:00:00Z",
-  "generated_utc": "2026-12-15T21:44:15Z",
+  "source_time_utc": "2026-12-08T00:00:00Z",
+  "generated_utc": "2026-12-16T13:35:25Z",
   "short_name": "VJ146A2",
   "variable": "DNB_BRDF-Corrected_NTL",
   "units": "nW·cm⁻²·sr⁻¹",
@@ -88,7 +88,8 @@
         "2026-12-04",
         "2026-12-05",
         "2026-12-06",
-        "2026-12-07"
+        "2026-12-07",
+        "2026-12-08"
       ],
       "radiance": [
         26.79,
@@ -151,7 +152,8 @@
         30.9,
         33.34,
         30.32,
-        21.98
+        21.98,
+        39.6
       ],
       "valid_share": [
         1.0,
@@ -214,7 +216,8 @@
         1.0,
         1.0,
         1.0,
-        0.88
+        0.88,
+        1.0
       ],
       "cloud_masked": [
         false,
@@ -262,6 +265,7 @@
         true,
         true,
         true,
+        false,
         false,
         false,
         false,
@@ -345,7 +349,8 @@
         "2026-12-04",
         "2026-12-05",
         "2026-12-06",
-        "2026-12-07"
+        "2026-12-07",
+        "2026-12-08"
       ],
       "radiance": [
         16.93,
@@ -408,7 +413,8 @@
         23.96,
         24.64,
         28.61,
-        31.58
+        31.58,
+        null
       ],
       "valid_share": [
         1.0,
@@ -471,7 +477,8 @@
         1.0,
         1.0,
         1.0,
-        1.0
+        1.0,
+        0.16
       ],
       "cloud_masked": [
         false,
@@ -534,7 +541,8 @@
         false,
         false,
         false,
-        false
+        false,
+        true
       ]
     },
     "Khulna": {
@@ -602,7 +610,8 @@
         "2026-12-04",
         "2026-12-05",
         "2026-12-06",
-        "2026-12-07"
+        "2026-12-07",
+        "2026-12-08"
       ],
       "radiance": [
         9.83,
@@ -665,7 +674,8 @@
         12.7,
         19.42,
         13.75,
-        12.86
+        12.86,
+        15.51
       ],
       "valid_share": [
         1.0,
@@ -728,6 +738,7 @@
         1.0,
         1.0,
         1.0,
+        1.0,
         1.0
       ],
       "cloud_masked": [
@@ -777,6 +788,7 @@
         true,
         true,
         true,
+        false,
         false,
         false,
         false,

@@ -10,27 +10,27 @@
    "metrics": {
     "rung": "same product (IMERG)",
     "unit": "mm/hr",
-    "spearman": 0.8712418969733878,
-    "n": 7189,
-    "median_rel_error": 0.731190148580003,
-    "bias": -1.5798596167714876,
+    "spearman": 0.861199244671378,
+    "n": 6998,
+    "median_rel_error": 0.7336901458768215,
+    "bias": -1.5639942417532913,
     "dates": [
      {
-      "date": "2026-11-26"
+      "date": "2026-11-27"
      },
      {
       "date": "2026-12-06"
      },
      {
-      "date": "2026-12-15"
+      "date": "2026-12-16"
      }
     ]
    },
    "threshold": "Spearman ≥ 0.9 and median relative error ≤ 15 % → verified; ρ ≥ 0.9 → values with stated error; ρ ≥ 0.6 → relative (provisional, onboarding defaults)",
    "pass": false,
    "note": "Rung: same product (IMERG). Onboarding run, 3 frames.",
-   "run_utc": "2026-12-15T21:46:07Z"
+   "run_utc": "2026-12-16T13:37:01Z"
   }
  ],
- "updated_utc": "2026-12-15T21:46:07Z"
+ "updated_utc": "2026-12-16T13:37:01Z"
 }
